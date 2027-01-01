@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#fbf8f1"><meta name="design-revision" content="production-20270101-R6"><title>2027年 幸福開花おみくじ</title><style>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#fbf8f1"><meta name="design-revision" content="production-20270101-R7"><title>2027年 幸福開花おみくじ</title><style>
 :root{--paper:#fbf8f1;--ink:#212529;--red:#ff0000;--marker:#ffd700;--base:16px;--body:14.4px;--leading:25.6px;--para:22.4px;--gutter:15px;--serif:"Times New Roman","Hiragino Mincho ProN","Yu Mincho",serif;--sans:sans-serif}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;font-size:16px}
@@ -91,13 +91,18 @@ article{padding:0}
 .chapter .funnel-image img{display:block;width:100%;height:auto;border-radius:0}
 .chapter .step-image{padding:0;border:1.5px solid #a52b23;overflow:visible}
 .chapter .step-image img{width:100%;height:auto;display:block;border-radius:0}
-.cta.image-cta{display:block;background:#f8efe9;padding:0;border:1px solid #b67e2e;min-height:0;line-height:0;border-radius:6px;box-shadow:0 5px 0 #aa7132,0 9px 17px #63391533;opacity:1;animation:cta-breathe 2.7s ease-in-out infinite}
-.cta.image-cta:before{z-index:1}
-.cta.image-cta img{display:block;width:100%;height:auto}
-.image-cta-wrap{padding:0;max-width:650px;margin:24px auto 35px}
-.sticky-cta .cta{border-color:#7d1c12;border-top-color:#ffde85;color:#fff8d9;background:linear-gradient(#d77a28 0%,#a83020 28%,#8e2319 65%,#6c160d 100%);box-shadow:0 5px 0 #651c10,0 8px 15px #84301540,inset 0 2px 1px #ffdc8c;text-shadow:0 1px 2px #5c100b}
-.sticky-cta small{margin-top:7px}
-@media(prefers-reduced-motion:reduce){.cta.image-cta{animation:none}}
+/* R7: uniform actual CTA, three clearly bordered feature groups, explicit boundary bands */
+.chapter.seed,.chapter.key,.chapter.oracle{padding-top:12px;padding-bottom:18px}
+.feature-card{border:1.5px solid var(--title-band);background:#fffdfa;border-radius:3px;padding:12px 12px 18px;box-shadow:0 3px 9px #6c3e2312;overflow:hidden}
+.chapter .feature-card>.image-heading{width:calc(100% + 24px);max-width:none;margin:-12px -12px 22.4px}
+.feature-card p:last-child{margin-bottom:0}
+.chapter p.offer-question{font-family:var(--serif);font-size:19.2px;line-height:1.55;font-weight:700;text-align:center;margin:30px 0 36px}
+.cta-wrap{max-width:650px;margin:24px auto 38px;padding:0 3px}
+.cta,.sticky-cta .cta{display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;cursor:pointer;border:1px solid #7d1c12;border-top-color:#ffde85;color:#fff8d9;background:linear-gradient(#d77a28 0%,#a83020 28%,#8e2319 65%,#6c160d 100%);box-shadow:0 5px 0 #651c10,0 8px 15px #84301540,inset 0 2px 1px #ffdc8c;text-shadow:0 1px 2px #5c100b}
+.cta:focus-visible{outline:3px solid #dca438;outline-offset:4px}
+.sticky-cta .cta{max-width:650px}
+@media(max-width:359px){.chapter p.offer-question{font-size:17.5px}.cta{font-size:16px}.sticky-cta .cta{font-size:15.5px}}
+
 </style></head><body><main><header class="hero"><h1 class="visually-hidden">2027年 幸福開花おみくじ</h1><figure class="funnel-image hero-image" data-content-image="1"><img src="assets/01.webp" alt="2027年 幸福開花おみくじ。引いた瞬間だけ喜んで、数日後には忘れてしまう。そんなおみくじ、もう卒業しませんか？ 選んだおみくじとあなた自身の願いを重ね、特別に霊視で読み解く" width="1080" height="1350" fetchpriority="high"></figure></header><article><section class="chapter intro"><p>突然ですが、<br>
 昨年のお正月に引いた<br>
 おみくじの内容を<br>
@@ -284,8 +289,8 @@ article{padding:0}
 何度も読み返していただけるように、<br>
 おみくじに加えて、<br>
 <mark>3つの特別鑑定</mark>をお届けします。</p>
-</section><section class="chapter seed"><figure class="funnel-image image-heading attention" data-content-image="11"><img src="assets/11.webp" alt="壱．幸福の種　あなたのオーラに眠る可能性" width="1200" height="960" loading="lazy" decoding="async"></figure>
-<figure class="funnel-image" data-content-image="12"><img src="assets/12.webp" alt="大地に眠る幸福の種" width="1200" height="960" loading="lazy" decoding="async"></figure>
+</section><section class="chapter seed"><div class="feature-card"><figure class="funnel-image image-heading attention" data-content-image="11"><img src="assets/11.webp" alt="壱．幸福の種　あなたのオーラに眠る可能性" width="1200" height="960" loading="lazy" decoding="async"></figure>
+
 <p>あなたがこれまで培ってきた力。<br>
 <span class="red">自分自身では気づいていない魅力。</span><br>
 そして、これから<br>
@@ -298,8 +303,8 @@ article{padding:0}
 <p>そして、その種を見つけたら、<br>
 次に大切なのは、<br>
 <span class="red">それを育てる環境を整える</span>ことです。</p>
-</section><section class="chapter key"><figure class="funnel-image image-heading attention" data-content-image="13"><img src="assets/13.webp" alt="弐．開花の鍵　手放すべきものと受け取るべきもの" width="1200" height="960" loading="lazy" decoding="async"></figure>
-<figure class="funnel-image" data-content-image="14"><img src="assets/14.webp" alt="蕾と黄金の鍵" width="1200" height="960" loading="lazy" decoding="async"></figure>
+</div></section><section class="chapter key"><div class="feature-card"><figure class="funnel-image image-heading attention" data-content-image="13"><img src="assets/13.webp" alt="弐．開花の鍵　手放すべきものと受け取るべきもの" width="1200" height="960" loading="lazy" decoding="async"></figure>
+
 <p>どれだけ素晴らしい種であっても、<br>
 その成長を妨げるものがあれば、<br>
 十分に育たないことがあります。</p>
@@ -320,8 +325,8 @@ article{padding:0}
 育てる環境を整えるヒントを得たら、</p>
 <p>いよいよ、実際に<br>
 どう育てていくのか。</p>
-</section><section class="chapter oracle"><figure class="funnel-image image-heading attention" data-content-image="15"><img src="assets/15.webp" alt="参．幸福開花の御神託　あなただけの2027年の開運行動" width="1200" height="960" loading="lazy" decoding="async"></figure>
-<figure class="funnel-image" data-content-image="16"><img src="assets/16.webp" alt="満開の花と神聖な光" width="1200" height="960" loading="lazy" decoding="async"></figure>
+</div></section><section class="chapter oracle"><div class="feature-card"><figure class="funnel-image image-heading attention" data-content-image="15"><img src="assets/15.webp" alt="参．幸福開花の御神託　あなただけの2027年の開運行動" width="1200" height="960" loading="lazy" decoding="async"></figure>
+
 <p>選んでいただいたおみくじと、<br>
 先ほどの霊視鑑定の内容を重ね、<br>
 <span class="red">2027年に意識してほしいことを</span><br>
@@ -337,7 +342,7 @@ article{padding:0}
 始めてみてほしいのか。</p>
 <p><mark>実践していただける形で</mark><br>
 お届けしていきます。</p>
-</section><section class="chapter before-after"><p>だからこそ、<br>
+</div></section><section class="chapter before-after"><h2 class="section-heading band">幸福開花おみくじで目指す未来</h2><p>だからこそ、<br>
 これまで、</p>
 <figure class="funnel-image attention" data-content-image="17"><img src="assets/17.webp" alt="Before：おみくじを引いてもいまいちピンとこない。大吉でも凶でも結局どうすればいいか分からない。2027年を迎えることになんとなく不安がある。自分のオーラの状態について考えたことがない。何かを変えたいけれど何から始めればいいか分からない。" width="1200" height="960" loading="lazy" decoding="async"></figure>
 
@@ -366,7 +371,7 @@ article{padding:0}
 育てていってほしいんです。</strong></p>
 <p>今回のおみくじには、<br>
 そのためのメッセージを込めました。</p>
-</section><section class="chapter offer-section"><p style="margin-top:48px">ただ、正直に言うと、<br>
+</section><section class="chapter offer-section"><h2 class="section-heading band">今回、特別にお届けする理由</h2><p>ただ、正直に言うと、<br>
 一人ひとりのお悩みや願いを確認し、<br>
 その内容に合わせて読み解く以上、</p>
 <p>一般的なおみくじを<br>
@@ -387,7 +392,7 @@ article{padding:0}
 2回引いても、600円ですよね。</p>
 <p>神社に足を運ぶたびに<br>
 おみくじを楽しむのも素敵ですが、</p>
-<p>今年は、一つのおみくじを<br>
+<p class="em offer-question">今年は、一つのおみくじを<br>
 ご自身の人生に重ね合わせて、<br>
 <strong><span class="red">深く読み解いてみませんか？</span></strong></p>
 <p>あなたが選んだおみくじに加え、<br>
@@ -399,9 +404,8 @@ article{padding:0}
 
 <p><span class="red">ワンコインで、</span><br>
 お届けさせていただきます🎁</p>
-<div class="cta-wrap image-cta-wrap" id="first-cta"><button type="button" class="cta image-cta" aria-label="幸福開花おみくじを受け取る（申し込み受付準備中）" aria-disabled="true" disabled><img src="assets/23.webp" alt="" width="1200" height="960" loading="lazy" decoding="async"></button><small>お申し込み受付準備中</small></div>
-</section><section class="chapter steps"><p>お受け取り方法も、<br>
-<span class="red">いたって簡単です。</span></p>
+<div class="cta-wrap" id="first-cta"><a class="cta" href="https://utage-system.com/p/sKijTSOq906o">幸福開花おみくじを受け取る<span aria-hidden="true">›</span></a></div>
+</section><section class="chapter steps"><h2 class="section-heading band">お受け取り方法も、<br>いたって簡単です。</h2>
 
 <div class="step step-image attention"><img src="assets/24.webp" alt="STEP 01 幸福開花おみくじにお申し込みいただく" width="1200" height="960" loading="lazy" decoding="async"></div>
 <div class="step step-image attention"><img src="assets/25.webp" alt="STEP 02 専用LINEにて直感でおみくじを選んでいただき、2027年に叶えたい願いや今のお悩みをお聞かせください" width="1200" height="960" loading="lazy" decoding="async"></div>
@@ -413,7 +417,7 @@ article{padding:0}
 お届けする予定のため</p>
 <p><strong><mark>何度でも読み返して</mark></strong><br>
 ご活用いただけます！</p>
-<figure class="funnel-image attention" data-content-image="27"><img src="assets/27.webp" alt="普通のおみくじ：結果を読むだけ。幸福開花おみくじ：私の願いに合わせた鑑定" width="1200" height="960" loading="lazy" decoding="async"></figure><figure class="funnel-image attention" data-content-image="28"><img src="assets/28.webp" alt="普通のおみくじと幸福開花おみくじの比較・PDFイメージ" width="1200" height="800" loading="lazy" decoding="async"></figure>
+<figure class="funnel-image attention" data-content-image="27"><img src="assets/27.webp" alt="普通のおみくじ：結果を読むだけ。幸福開花おみくじ：私の願いに合わせた鑑定" width="1200" height="960" loading="lazy" decoding="async"></figure>
 <hr class="rule">
 </section><section class="chapter closing"><h2 class="section-heading band">最後に…</h2>
 <p>あなたには、<br>
@@ -449,7 +453,7 @@ article{padding:0}
 <p class="signature">ニッシー</p>
 <figure class="funnel-image attention" data-content-image="29"><img src="assets/29.webp" alt="2027年 幸福開花おみくじ 新春特別価格500円" width="1200" height="960" loading="lazy" decoding="async"></figure>
 
-<div class="cta-wrap image-cta-wrap"><button type="button" class="cta image-cta" aria-label="あなたの幸福開花おみくじを受け取る（申し込み受付準備中）" aria-disabled="true" disabled><img src="assets/30.webp" alt="" width="1200" height="960" loading="lazy" decoding="async"></button><small>お申し込み受付準備中</small></div></section></article></main><div class="sticky-cta" id="sticky-cta" aria-hidden="true"><button type="button" class="cta" aria-disabled="true" disabled>幸福開花おみくじを受け取る<span aria-hidden="true">›</span></button><small>お申し込み受付準備中</small></div>
+<div class="cta-wrap"><a class="cta" href="https://utage-system.com/p/sKijTSOq906o">幸福開花おみくじを受け取る<span aria-hidden="true">›</span></a></div></section></article></main><div class="sticky-cta" id="sticky-cta" aria-hidden="true" inert><a class="cta" href="https://utage-system.com/p/sKijTSOq906o">幸福開花おみくじを受け取る<span aria-hidden="true">›</span></a></div>
 <script>
 (function(){
  const first=document.querySelector('#first-cta .cta'), sticky=document.getElementById('sticky-cta');
@@ -458,9 +462,10 @@ article{padding:0}
  function show(){
    ticking=false;
    const viewport=window.visualViewport ? window.visualViewport.height + window.visualViewport.offsetTop : window.innerHeight;
-   const visible=first.getBoundingClientRect().top+first.getBoundingClientRect().height*0.35<=viewport;
+   const visible=first.getBoundingClientRect().top<=viewport;
    sticky.classList.toggle('is-visible',visible);
    sticky.setAttribute('aria-hidden',String(!visible));
+   sticky.inert=!visible;
  }
  function update(){if(!ticking){ticking=true;requestAnimationFrame(show)}}
  window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update,{passive:true});
